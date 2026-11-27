@@ -1,0 +1,6 @@
+{
+  "name": "diff-speed-01-run-20261126",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node test.mjs", "bench": "node bench.mjs" }
+}
